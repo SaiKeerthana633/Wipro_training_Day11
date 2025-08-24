@@ -1,0 +1,8 @@
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\bin\Debug\SOLID_PRINCIPLE.exe.config
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\bin\Debug\SOLID_PRINCIPLE.exe
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\bin\Debug\SOLID_PRINCIPLE.pdb
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\obj\Debug\SOLID_PRINCIPLE.csproj.AssemblyReference.cache
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\obj\Debug\SOLID_PRINCIPLE.csproj.CoreCompileInputs.cache
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\obj\Debug\SOLID_PRINCIPLE.exe
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\obj\Debug\SOLID_PRINCIPLE.pdb
+C:\Users\saisa\source\repos\SOLID_PRINCIPLE\SOLID_PRINCIPLE\obj\Debug\SOLID_PRINCIPLE.exe.config
